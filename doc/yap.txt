@@ -1,0 +1,47 @@
+*yap.txt*  Offline voice dictation history and Words vocabulary for Neovim
+
+==============================================================================
+CONTENTS                                                        *yap-contents*
+
+    1. Overview ................................. |yap-overview|
+    2. Commands ................................. |yap-commands|
+    3. Configuration ............................ |yap-config|
+
+==============================================================================
+1. OVERVIEW                                                     *yap-overview*
+
+yap.nvim pairs Neovim with Yap (https://yapapp.cc/from/neovim), an on-device
+voice dictation app for Apple Silicon Mac and Windows with zero cloud audio
+uploads. Dictate prompts, comments, and docs straight into Neovim by holding
+Fn on Mac (or Ctrl+Win on Windows), then use yap.nvim to recall history or
+teach Yap your codebase symbols locally.
+
+==============================================================================
+2. COMMANDS                                                     *yap-commands*
+
+:YapLast                                                            *:YapLast*
+    Inserts your most recent local Yap dictation at the cursor.
+
+:YapHistory [query]                                              *:YapHistory*
+    Searches your local Yap dictation history (SQLite, read-only) and opens
+    vim.ui.select (works with Telescope, fzf-lua, and dressing.nvim).
+
+:YapAddWord [word]                                               *:YapAddWord*
+    Adds the word under your cursor (or the given argument) into Yap's local
+    custom-words.json so technical names and symbols are spelled right.
+
+:YapTranscribe {file}                                         *:YapTranscribe*
+    Transcribes a local audio file offline via yap-transcribe (founden-bot/yap-mcp)
+    and inserts the finished transcript at the cursor.
+
+==============================================================================
+3. CONFIGURATION                                                  *yap-config*
+
+>lua
+    require("yap").setup({
+      history_limit = 30,
+      transcribe_cmd = "yap-transcribe",
+    })
+<
+
+vim:tw=78:ts=8:ft=help:norl:
