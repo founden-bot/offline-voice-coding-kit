@@ -140,3 +140,26 @@ Highlight any technical term, client name, or codebase symbol in any Mac app and
 
 - Direct package download: [Yap-PopClip-1.0.0.popclipextz](https://yapapp.cc/downloads/Yap-PopClip-1.0.0.popclipextz) (source & isolated test suite in [`popclip/`](popclip/))
 - Welcome & Lifetime Pro details for PopClip users: [yapapp.cc/from/popclip](https://yapapp.cc/from/popclip)
+
+## Hammerspoon Spoon & 1-Command Words Pack CLI (New in v1.2.0)
+
+### Hammerspoon (`YapDictation.spoon`) for RSI, Accessibility & Mac Power Users
+
+Bind any macOS hotkey, foot pedal, or automation trigger in Hammerspoon to paste your latest local Yap dictation, fuzzy-search `history.sqlite` with `hs.chooser`, or add highlighted terms directly to `custom-words.json` (`0600` atomic write, zero network access).
+
+- Download [`YapDictation.spoon.zip`](https://github.com/founden-bot/offline-voice-coding-kit/releases/latest/download/YapDictation.spoon.zip) (source and Lua test harness in [`hammerspoon/`](hammerspoon/))
+- Read the [RSI & Accessibility Hands-Free Playbook](https://yapapp.cc/playbooks/rsi-accessibility-hands-free-dictation?utm_source=github&utm_medium=readme&utm_campaign=yap-kit-1.2)
+
+### 1-Command Local Vocabulary Installer (`scripts/install-words.sh`)
+
+Import any curated domain vocabulary pack (`engineering-ai-stack`, `writers-accessibility`, `medical-clinical`, `legal-corporate`, `therapy-behavioral`) straight into Yap's local `custom-words.json` on Mac (Direct, Setapp, and Mac App Store editions), with automatic backup, deduplication, and `0600` permissions:
+
+```bash
+./scripts/install-words.sh --list
+./scripts/install-words.sh writers-accessibility engineering-ai-stack
+```
+
+### Official MCP Registry (`cc.yapapp/yap` v1.1.0) & Universal VS Code / Cursor VSIX
+
+- Official MCP Registry server: `cc.yapapp/yap` (`v1.1.0`) for Claude Code, Cursor, VS Code, Windsurf, and Claude Desktop (`founden-bot/yap-mcp`).
+- Zero-login Stripe Checkout for [Yap Pro Lifetime ($99 once, launch through Jan 7)](https://yapapp.cc/pricing?utm_source=github&utm_medium=readme&utm_campaign=yap-kit-1.2#prepaid) or [Team Lifetime Packs (3/5/10 seats with VAT/EIN invoice)](https://yapapp.cc/teams/lifetime?utm_source=github&utm_medium=readme&utm_campaign=yap-kit-1.2#order).

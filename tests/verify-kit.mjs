@@ -55,6 +55,8 @@ const scripts = [
   'raycast-scripts/yap-search-dictations.sh',
   'raycast-scripts/yap-team-tco-calculator.sh',
   'scripts/verify-offline-dictation.sh',
+  'scripts/install-words.sh',
+  'hammerspoon/test.sh',
 ];
 for (const s of scripts) {
   execFileSync('bash', ['-n', path.join(ROOT, s)]);
@@ -86,5 +88,24 @@ const tcoOut = execFileSync('bash', [path.join(ROOT, 'raycast-scripts/yap-team-t
 });
 assert.ok(tcoOut.includes('$395') && tcoOut.includes('$2160'), `Unexpected TCO output: ${tcoOut}`);
 
+
+// Test scripts/install-words.sh against isolated YAP_DATA_DIR
+const wordsDir = path.join(tmpDir, 'yap-words-test');
+const listOut = execFileSync('bash', [path.join(ROOT, 'scripts/install-words.sh'), '--list'], { encoding: 'utf8' });
+assert.ok(listOut.includes('writers-accessibility'), `Missing writers-accessibility pack: ${listOut}`);
+const instOut = execFileSync('bash', [path.join(ROOT, 'scripts/install-words.sh'), 'writers-accessibility'], {
+  env: { ...process.env, YAP_DATA_DIR: wordsDir },
+  encoding: 'utf8',
+});
+assert.ok(instOut.includes('Installed') && instOut.includes('writers-accessibility'), `Unexpected install output: ${instOut}`);
+const wordsJson = JSON.parse(fs.readFileSync(path.join(wordsDir, 'custom-words.json'), 'utf8'));
+assert.ok(wordsJson.words.some((w) => w.word === 'Scrivener'), 'Missing Scrivener in installed words');
+assert.ok(wordsJson.words.some((w) => w.word === 'Hammerspoon'), 'Missing Hammerspoon in installed words');
+const instOut2 = execFileSync('bash', [path.join(ROOT, 'scripts/install-words.sh'), 'writers-accessibility'], {
+  env: { ...process.env, YAP_DATA_DIR: wordsDir },
+  encoding: 'utf8',
+});
+assert.ok(instOut2.includes('Installed 0 new term(s)'), `Expected idempotent 0 new terms on second run: ${instOut2}`);
+
 fs.rmSync(tmpDir, { recursive: true, force: true });
-console.log(`PASS: offline-voice-coding-kit verified (${files.length} files, 16 workflows, 4 procurement kits, 4 vocabulary packs, 3 Raycast scripts tested against isolated SQLite DB, 0 em-dashes, 0 audio).`);
+console.log(`PASS: offline-voice-coding-kit verified (${files.length} files, 16 workflows, 4 procurement kits, 5 vocabulary packs, 3 Raycast scripts tested against isolated SQLite DB, 0 em-dashes, 0 audio).`);
