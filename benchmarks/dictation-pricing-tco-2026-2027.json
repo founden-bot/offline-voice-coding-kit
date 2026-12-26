@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "title": "2026-2027 Dictation Software Pricing and Multi-Seat Team TCO Study",
+    "publisher": "Yap Research (O-mega Enterprise Inc.)",
+    "updated": "2026-12-13",
+    "license": "CC-BY-4.0",
+    "canonical_url": "https://yapapp.cc/data/dictation-app-prices",
+    "links": [
+      "https://yapapp.cc/free-transcription-tools",
+      "https://yapapp.cc/online-dictation",
+      "https://yapapp.cc/pricing#prepaid",
+      "https://yapapp.cc/teams#order"
+    ]
+  },
+  "records": [
+    {
+      "product": "Yap Pay-Once (Individual)",
+      "billing": "1-year prepaid (no auto-renew)",
+      "price_1yr_1seat_usd": 69.0,
+      "price_3yr_1seat_usd": 207.0,
+      "team_10seats_1yr_usd": 552.0,
+      "team_25seats_1yr_usd": 1207.5,
+      "platforms": "Mac, Windows, iOS, Android",
+      "offline": "Yes"
+    },
+    {
+      "product": "Yap Team Pack (3-24 seats)",
+      "billing": "Annual prepaid invoice ($55.20/seat)",
+      "price_1yr_1seat_usd": 55.2,
+      "price_3yr_1seat_usd": 165.6,
+      "team_10seats_1yr_usd": 552.0,
+      "team_25seats_1yr_usd": 1207.5,
+      "platforms": "Mac, Windows, iOS, Android",
+      "offline": "Yes"
+    },
+    {
+      "product": "Superwhisper Pro",
+      "billing": "Annual ($84.99) or Lifetime ($249.99)",
+      "price_1yr_1seat_usd": 84.99,
+      "price_3yr_1seat_usd": 249.99,
+      "team_10seats_1yr_usd": 849.9,
+      "team_25seats_1yr_usd": 2124.75,
+      "platforms": "Mac, iOS, Windows beta",
+      "offline": "Local + Cloud"
+    },
+    {
+      "product": "Aqua Voice Pro",
+      "billing": "Annual subscription ($8/mo)",
+      "price_1yr_1seat_usd": 96.0,
+      "price_3yr_1seat_usd": 288.0,
+      "team_10seats_1yr_usd": 960.0,
+      "team_25seats_1yr_usd": 2400.0,
+      "platforms": "Mac, Windows, iOS",
+      "offline": "No (Cloud)"
+    },
+    {
+      "product": "Wispr Flow Pro",
+      "billing": "Annual subscription ($12/mo)",
+      "price_1yr_1seat_usd": 144.0,
+      "price_3yr_1seat_usd": 432.0,
+      "team_10seats_1yr_usd": 1440.0,
+      "team_25seats_1yr_usd": 3600.0,
+      "platforms": "Mac, Windows, iOS, Android",
+      "offline": "No (Cloud)"
+    },
+    {
+      "product": "Monologue Pro",
+      "billing": "Annual subscription ($12/mo)",
+      "price_1yr_1seat_usd": 144.0,
+      "price_3yr_1seat_usd": 432.0,
+      "team_10seats_1yr_usd": 1440.0,
+      "team_25seats_1yr_usd": 3600.0,
+      "platforms": "Mac, iOS only",
+      "offline": "Hybrid"
+    },
+    {
+      "product": "Willow Voice Pro",
+      "billing": "Annual subscription ($12/mo)",
+      "price_1yr_1seat_usd": 144.0,
+      "price_3yr_1seat_usd": 432.0,
+      "team_10seats_1yr_usd": 1440.0,
+      "team_25seats_1yr_usd": 3600.0,
+      "platforms": "Mac, iOS only",
+      "offline": "No (Cloud)"
+    },
+    {
+      "product": "Typeless Pro",
+      "billing": "Annual ($144/yr) or Monthly ($30/mo)",
+      "price_1yr_1seat_usd": 144.0,
+      "price_3yr_1seat_usd": 432.0,
+      "team_10seats_1yr_usd": 1440.0,
+      "team_25seats_1yr_usd": 3600.0,
+      "platforms": "Mac, Windows, Linux, Mobile",
+      "offline": "No (Cloud)"
+    },
+    {
+      "product": "Otter.ai Pro",
+      "billing": "Monthly ($16.99/mo = $203.88/yr)",
+      "price_1yr_1seat_usd": 203.88,
+      "price_3yr_1seat_usd": 611.64,
+      "team_10seats_1yr_usd": 2038.8,
+      "team_25seats_1yr_usd": 5097.0,
+      "platforms": "Web, iOS, Android",
+      "offline": "No (Cloud)"
+    },
+    {
+      "product": "Dragon Professional 16",
+      "billing": "One-time Windows desktop licence",
+      "price_1yr_1seat_usd": 699.0,
+      "price_3yr_1seat_usd": 699.0,
+      "team_10seats_1yr_usd": 6990.0,
+      "team_25seats_1yr_usd": 17475.0,
+      "platforms": "Windows x64 only",
+      "offline": "Yes"
+    }
+  ]
+}
