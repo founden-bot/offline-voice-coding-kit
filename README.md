@@ -94,6 +94,10 @@ Add the `raycast-scripts/` folder under **Raycast Settings -> Extensions -> Scri
 - **Cursor rule:** `.cursor/rules/voice-prompting.mdc`
 - **Offline verification check (macOS, read-only, zero audio):** `bash scripts/verify-offline-dictation.sh`
 
+### 6. Localized EU & LATAM GDPR/LGPD Team Lifetime Bundles & Quickstarts
+- **Localized Team Lifetime & Compliance Pages (3/5/10+ seats, 16 Stripe currencies, zero renewals):** [DE (DSGVO)](https://yapapp.cc/de/teams) | [NL (AVG)](https://yapapp.cc/nl/teams) | [FR (RGPD)](https://yapapp.cc/fr/teams) | [ES (RGPD)](https://yapapp.cc/es/teams) | [IT (GDPR)](https://yapapp.cc/it/teams) | [PT/BR (LGPD)](https://yapapp.cc/pt/teams)
+- **Tailored Ecosystem Quickstarts:** [Homebrew](https://yapapp.cc/from/homebrew) | [Raycast](https://yapapp.cc/from/raycast) | [Obsidian](https://yapapp.cc/from/obsidian) | [Zotero](https://yapapp.cc/from/zotero)
+
 ## Automated Verification (Zero Audio Playback)
 
 ```bash
