@@ -1,0 +1,11 @@
+product,billing,price_1yr_1seat_usd,price_3yr_1seat_usd,team_10seats_1yr_usd,team_25seats_1yr_usd,platforms,offline
+Yap Pay-Once (Individual),1-year prepaid (no auto-renew),69.0,207.0,552.0,1207.5,"Mac, Windows, iOS, Android",Yes
+Yap Team Pack (3-24 seats),Annual prepaid invoice ($55.20/seat),55.2,165.6,552.0,1207.5,"Mac, Windows, iOS, Android",Yes
+Superwhisper Pro,Annual ($84.99) or Lifetime ($249.99),84.99,249.99,849.9,2124.75,"Mac, iOS, Windows beta",Local + Cloud
+Aqua Voice Pro,Annual subscription ($8/mo),96.0,288.0,960.0,2400.0,"Mac, Windows, iOS",No (Cloud)
+Wispr Flow Pro,Annual subscription ($12/mo),144.0,432.0,1440.0,3600.0,"Mac, Windows, iOS, Android",No (Cloud)
+Monologue Pro,Annual subscription ($12/mo),144.0,432.0,1440.0,3600.0,"Mac, iOS only",Hybrid
+Willow Voice Pro,Annual subscription ($12/mo),144.0,432.0,1440.0,3600.0,"Mac, iOS only",No (Cloud)
+Typeless Pro,Annual ($144/yr) or Monthly ($30/mo),144.0,432.0,1440.0,3600.0,"Mac, Windows, Linux, Mobile",No (Cloud)
+Otter.ai Pro,Monthly ($16.99/mo = $203.88/yr),203.88,611.64,2038.8,5097.0,"Web, iOS, Android",No (Cloud)
+Dragon Professional 16,One-time Windows desktop licence,699.0,699.0,6990.0,17475.0,Windows x64 only,Yes
