@@ -110,3 +110,30 @@ node tests/verify-kit.mjs
 - Benchmarks, procurement dossiers, Words packs, and voice-to-prompt workflows: **CC BY 4.0**
 
 Maintained by [Yap](https://yapapp.cc) (O-mega Enterprise, Inc.). Contact: hello@yapapp.cc
+
+## Neovim Plugin (`lazy.nvim`) & PopClip Mac Extension (New in v1.1.0)
+
+### Neovim (`:YapLast`, `:YapHistory`, `:YapAddWord`, `:YapTranscribe`)
+
+Install this repo directly as a native `lazy.nvim` plugin (100% local SQLite + `custom-words.json`, zero cloud uploads):
+
+```lua
+{
+  "founden-bot/offline-voice-coding-kit",
+  cmd = { "YapLast", "YapHistory", "YapAddWord", "YapTranscribe" },
+  keys = {
+    { "<leader>yl", "<cmd>YapLast<cr>", desc = "Yap: insert last dictation" },
+    { "<leader>yh", "<cmd>YapHistory<cr>", desc = "Yap: search dictation history" },
+    { "<leader>yw", "<cmd>YapAddWord<cr>", desc = "Yap: add word under cursor to Words" },
+  },
+}
+```
+
+Welcome & Mac/Windows Lifetime Pro details for Neovim users: [yapapp.cc/from/neovim](https://yapapp.cc/from/neovim).
+
+### PopClip for Mac (`Yap-PopClip-1.0.0.popclipextz`)
+
+Highlight any technical term, client name, or codebase symbol in any Mac app and click **Add to Yap Words** (writes atomically to Yap's local `custom-words.json` across Direct, Setapp, and Mac App Store editions), or click **Paste Last Yap** to paste your latest dictation.
+
+- Direct package download: [Yap-PopClip-1.0.0.popclipextz](https://yapapp.cc/downloads/Yap-PopClip-1.0.0.popclipextz) (source & isolated test suite in [`popclip/`](popclip/))
+- Welcome & Lifetime Pro details for PopClip users: [yapapp.cc/from/popclip](https://yapapp.cc/from/popclip)
