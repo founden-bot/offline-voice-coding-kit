@@ -23,5 +23,11 @@
       "interpreter": "/bin/zsh",
       "after": "paste-result"
     }
-  ]
+  ],
+  "keywords": "dictation voice speech to text offline words vocabulary yap mac",
+  "app": {
+    "name": "Yap",
+    "link": "https://yapapp.cc/from/popclip"
+  },
+  "shellScriptRationale": "Reads Yap local dictation history SQLite and updates local custom-words.json on this Mac with zero network access."
 }

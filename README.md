@@ -14,7 +14,7 @@ brew install --cask founden-bot/tap/yap
 
 - **Direct notarized Mac download:** [yapapp.cc/mac](https://yapapp.cc/mac?utm_source=github&utm_medium=readme&utm_campaign=offline-voice-coding-kit&utm_content=mac) (types into Claude Code, Cursor, Codex, Ghostty, iTerm2, Warp, Obsidian, and SSH sessions without modifying the clipboard or pressing Enter)
 - **Local audio-file MCP server (MIT, zero API key):** `claude mcp add yap -- npx -y github:founden-bot/yap-mcp` ([founden-bot/yap-mcp](https://github.com/founden-bot/yap-mcp))
-- **Local note-app plugins (MIT, Whisper WebAssembly):** [Obsidian](https://github.com/founden-bot/yap-obsidian) · [Logseq](https://github.com/founden-bot/yap-logseq) · [SiYuan](https://github.com/founden-bot/yap-siyuan) · [Zotero 7-10](https://github.com/founden-bot/yap-zotero) · [Alfred](https://github.com/founden-bot/alfred-yap-dictation) · [Flow Launcher (Windows)](https://github.com/founden-bot/yap-flow-launcher)
+- **Local note-app plugins (MIT, Whisper WebAssembly):** [Obsidian](https://github.com/founden-bot/yap-obsidian) · [Logseq](https://github.com/founden-bot/yap-logseq) · [SiYuan](https://github.com/founden-bot/yap-siyuan) · [Zotero 7-10](https://github.com/founden-bot/yap-zotero) · [Alfred v1.1.0 (`yap`, `yaplast`, `yapword`)](https://github.com/founden-bot/alfred-yap-dictation/releases/tag/v1.1.0) · [Flow Launcher (Windows)](https://github.com/founden-bot/yap-flow-launcher)
 
 ## Local vs Cloud Dictation Benchmark (Dec 2026 Verified)
 
