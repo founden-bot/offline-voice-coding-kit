@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<oor:component-data xmlns:oor="http://openoffice.org/2001/registry"
+                    xmlns:xs="http://www.w3.org/2001/XMLSchema"
+                    oor:name="Addons"
+                    oor:package="org.openoffice.Office">
+  <node oor:name="AddonUI">
+    <node oor:name="OfficeMenuBar">
+      <node oor:name="cc.yapapp.libreoffice.menubar" oor:op="replace">
+        <prop oor:name="Title" oor:type="xs:string">
+          <value xml:lang="en-US">Yap Dictation</value>
+          <value xml:lang="de">Yap Diktieren</value>
+          <value xml:lang="fr">Yap Dictée</value>
+          <value xml:lang="nl">Yap Dicteren</value>
+          <value xml:lang="es">Yap Dictado</value>
+          <value xml:lang="it">Yap Dettatura</value>
+        </prop>
+        <prop oor:name="Target" oor:type="xs:string">
+          <value>_self</value>
+        </prop>
+        <prop oor:name="Context" oor:type="xs:string">
+          <value>com.sun.star.text.TextDocument</value>
+        </prop>
+        <node oor:name="Submenu">
+          <node oor:name="m1" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>service:cc.yapapp.libreoffice.YapJob?insert_latest</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="en-US">Insert Latest Local Dictation</value>
+              <value xml:lang="de">Letztes lokales Diktat einfügen</value>
+              <value xml:lang="fr">Insérer la dernière dictée locale</value>
+              <value xml:lang="nl">Laatste lokale dictee invoegen</value>
+              <value xml:lang="es">Insertar el último dictado local</value>
+              <value xml:lang="it">Inserisci l'ultima dettatura locale</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string">
+              <value>_self</value>
+            </prop>
+          </node>
+          <node oor:name="m2" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>service:cc.yapapp.libreoffice.YapJob?add_words</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="en-US">Add Selection to Yap Local Words</value>
+              <value xml:lang="de">Auswahl zu lokalen Yap-Wörtern hinzufügen</value>
+              <value xml:lang="fr">Ajouter la sélection aux mots locaux Yap</value>
+              <value xml:lang="nl">Selectie toevoegen aan lokale Yap-woorden</value>
+              <value xml:lang="es">Añadir selección a palabras locales de Yap</value>
+              <value xml:lang="it">Aggiungi selezione alle parole locali di Yap</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string">
+              <value>_self</value>
+            </prop>
+          </node>
+          <node oor:name="m3" oor:op="replace">
+            <prop oor:name="URL" oor:type="xs:string">
+              <value>service:cc.yapapp.libreoffice.YapJob?open_transcriber</value>
+            </prop>
+            <prop oor:name="Title" oor:type="xs:string">
+              <value xml:lang="en-US">Transcribe Audio Offline in Browser</value>
+              <value xml:lang="de">Audio lokal im Browser transkribieren</value>
+              <value xml:lang="fr">Transcrire l'audio localement dans le navigateur</value>
+              <value xml:lang="nl">Audio lokaal transcriberen in de browser</value>
+              <value xml:lang="es">Transcribir audio en local en el navegador</value>
+              <value xml:lang="it">Trascrivi audio in locale nel browser</value>
+            </prop>
+            <prop oor:name="Target" oor:type="xs:string">
+              <value>_self</value>
+            </prop>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+</oor:component-data>

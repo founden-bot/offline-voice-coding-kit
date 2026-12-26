@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<description xmlns="http://openoffice.org/extensions/description/2006"
+             xmlns:d="http://openoffice.org/extensions/description/2006"
+             xmlns:xlink="http://www.w3.org/1999/xlink">
+  <identifier value="cc.yapapp.libreoffice"/>
+  <version value="1.0.0"/>
+  <platform value="all"/>
+  <dependencies>
+    <d:LibreOffice-minimal-version value="7.0" d:name="LibreOffice 7.0"/>
+  </dependencies>
+  <publisher>
+    <name xlink:href="https://yapapp.cc/teams" lang="en">Yap (O-mega Enterprise, Inc.)</name>
+    <name xlink:href="https://yapapp.cc/de/teams" lang="de">Yap (O-mega Enterprise, Inc.)</name>
+  </publisher>
+  <display-name>
+    <name lang="en">Yap Offline Dictation</name>
+    <name lang="de">Yap Lokales Diktieren</name>
+    <name lang="fr">Yap Dictée Locale</name>
+    <name lang="nl">Yap Lokaal Dicteren</name>
+    <name lang="es">Yap Dictado Local</name>
+    <name lang="it">Yap Dettatura Locale</name>
+  </display-name>
+  <icon>
+    <default xlink:href="icon.png"/>
+  </icon>
+  <extension-description>
+    <src xlink:href="description-en.txt" lang="en"/>
+    <src xlink:href="description-de.txt" lang="de"/>
+  </extension-description>
+  <registration>
+    <simple-license accept-by="user" suppress-on-update="true">
+      <license-text xlink:href="LICENSE" lang="en"/>
+    </simple-license>
+  </registration>
+</description>

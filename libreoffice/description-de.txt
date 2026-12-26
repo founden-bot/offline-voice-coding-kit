@@ -1,0 +1,1 @@
+Lokale DSGVO-Diktier-Erweiterung fuer LibreOffice Writer (macOS, Windows, Linux). Fuegt Ihr letztes lokales Yap-Diktat aus der lokalen history.sqlite direkt am Cursor ein, speichert markierte Fachbegriffe oder Mandantennamen lokal in custom-words.json und oeffnet den lokalen Browser-Transkribierer ohne Cloud-Upload.
