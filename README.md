@@ -150,6 +150,10 @@ Bind any macOS hotkey, foot pedal, or automation trigger in Hammerspoon to paste
 - Download [`YapDictation.spoon.zip`](https://github.com/founden-bot/offline-voice-coding-kit/releases/latest/download/YapDictation.spoon.zip) (source and Lua test harness in [`hammerspoon/`](hammerspoon/))
 - Read the [RSI & Accessibility Hands-Free Playbook](https://yapapp.cc/playbooks/rsi-accessibility-hands-free-dictation?utm_source=github&utm_medium=readme&utm_campaign=yap-kit-1.2)
 
+### macOS Built-In AppleScript & Shortcuts (`macos-applescript/`)
+
+Zero-dependency AppleScripts for Apple's built-in **Shortcuts**, **Automator Quick Actions**, **Keyboard Maestro**, and **BetterTouchTool** (no Raycast, Neovim, or Hammerspoon required): [`macos-applescript/paste-last-yap.applescript`](macos-applescript/paste-last-yap.applescript) and [`macos-applescript/add-word-to-yap.applescript`](macos-applescript/add-word-to-yap.applescript).
+
 ### 1-Command Local Vocabulary Installer (`scripts/install-words.sh`)
 
 Import any curated domain vocabulary pack (`engineering-ai-stack`, `writers-accessibility`, `medical-clinical`, `legal-corporate`, `therapy-behavioral`) straight into Yap's local `custom-words.json` on Mac (Direct, Setapp, and Mac App Store editions), with automatic backup, deduplication, and `0600` permissions:
