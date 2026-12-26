@@ -1,0 +1,27 @@
+{
+  "name": "Yap Dictation",
+  "identifier": "cc.yapapp.popclip.yap",
+  "description": "Add highlighted terms to Yap local Words vocabulary or paste your latest offline Mac dictation.",
+  "popclipVersion": 4586,
+  "icon": "icon.svg",
+  "actions": [
+    {
+      "title": "Add to Yap Words",
+      "icon": "icon.svg",
+      "requirements": [
+        "text"
+      ],
+      "shellScriptFile": "add-word.sh",
+      "interpreter": "/bin/zsh",
+      "after": "show-status"
+    },
+    {
+      "title": "Paste Last Yap",
+      "icon": "icon.svg",
+      "requirements": [],
+      "shellScriptFile": "paste-last.sh",
+      "interpreter": "/bin/zsh",
+      "after": "paste-result"
+    }
+  ]
+}
