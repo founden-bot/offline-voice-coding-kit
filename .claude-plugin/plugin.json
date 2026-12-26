@@ -1,0 +1,12 @@
+{
+  "name": "offline-voice-coding-kit",
+  "version": "1.0.0",
+  "description": "100% local Mac voice-coding workflows, custom Words packs, and zero-cloud privacy verification for Claude Code, Cursor, Obsidian, and Raycast.",
+  "author": {
+    "name": "Yap (O-mega Enterprise, Inc.)",
+    "url": "https://yapapp.cc"
+  },
+  "homepage": "https://yapapp.cc/voice-coding",
+  "repository": "https://github.com/founden-bot/offline-voice-coding-kit",
+  "license": "MIT"
+}

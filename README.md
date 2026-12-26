@@ -1,0 +1,108 @@
+# Offline Voice Coding Kit (100% Local Mac Dictation)
+
+Open-source voice-to-prompt workflows, Raycast Script Commands, Claude Code & Cursor skills, custom local Words vocabulary packs, verified local-vs-cloud latency & privacy benchmarks, and printable B2B IT/HIPAA/GDPR/ABA Rule 1.6 procurement kits built for **[Yap](https://yapapp.cc/voice-coding)** (100% on-device speech recognition for Apple Silicon Mac, Windows, iPhone, and Android).
+
+> **Why this repo exists:** Cloud dictation tools like Wispr Flow and Aqua Voice upload microphone audio to vendor servers (and capture screen/cursor context by default) while charging $120 to $180/seat/year forever. Engineering teams, medical clinics, law firms, and therapy practices need strictly local dictation they can verify offline and own outright.
+
+## Quick Install on Mac (Homebrew or Direct)
+
+```bash
+brew tap founden-bot/tap
+brew trust --cask founden-bot/tap/yap
+brew install --cask founden-bot/tap/yap
+```
+
+- **Direct notarized Mac download:** [yapapp.cc/mac](https://yapapp.cc/mac?utm_source=github&utm_medium=readme&utm_campaign=offline-voice-coding-kit&utm_content=mac) (types into Claude Code, Cursor, Codex, Ghostty, iTerm2, Warp, Obsidian, and SSH sessions without modifying the clipboard or pressing Enter)
+- **Local audio-file MCP server (MIT, zero API key):** `claude mcp add yap -- npx -y github:founden-bot/yap-mcp` ([founden-bot/yap-mcp](https://github.com/founden-bot/yap-mcp))
+- **Local note-app plugins (MIT, Whisper WebAssembly):** [Obsidian](https://github.com/founden-bot/yap-obsidian) · [Logseq](https://github.com/founden-bot/yap-logseq) · [SiYuan](https://github.com/founden-bot/yap-siyuan) · [Zotero 7-10](https://github.com/founden-bot/yap-zotero) · [Alfred](https://github.com/founden-bot/alfred-yap-dictation) · [Flow Launcher (Windows)](https://github.com/founden-bot/yap-flow-launcher)
+
+## Local vs Cloud Dictation Benchmark (Dec 2026 Verified)
+
+Full machine-readable dataset: [benchmarks/local-vs-cloud-latency-privacy-2026-2027.csv](benchmarks/local-vs-cloud-latency-privacy-2026-2027.csv) and [.json](benchmarks/local-vs-cloud-latency-privacy-2026-2027.json) (CC BY 4.0).
+
+| Tool | Processing | Works With Wi-Fi Off | Screen / Context Sent | Measured / Published Latency | 3-Year Single Cost | 3-Year 5-Seat Cost |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Yap (Parakeet TDT v3)** | 100% on-device | Yes | None | **0.56s** median (M5 Pro), **1.44s** (M2 Pro) | **$99** launch / $129 reg (Lifetime) | **$395** once (Team Lifetime) |
+| **Superwhisper Pro** | Local or optional cloud AI | Yes (local mode) | Screen context in Pro AI modes | Local hardware speed | $249.99 lifetime ($254.97 annual) | $1,250 lifetime |
+| **VoiceInk** | Local (optional cloud) | Yes (local mode) | Optional cloud enhancement | Local hardware speed | $25 (1 Mac) to $49 (3 Macs) | $125+ (Mac/iOS only) |
+| **MacWhisper Pro** | Local (optional BYOK) | Yes (local mode) | Optional BYOK cloud prompts | Local hardware speed | EUR 59 once | Per-seat EUR 59 (Mac/iOS only) |
+| **Wispr Flow Pro** | Cloud servers only | No | On by default | ~0.70s vendor target | $432 (annual) | $2,160 (annual) |
+| **Aqua Voice Pro** | Cloud servers | No (cloud default) | Privacy Mode off by default | ~1.0s vendor estimate | $360 (annual) | $1,800 (annual) |
+| **Dragon Medical One** | Cloud servers (BAA) | No | Cloud EHR processing | Cloud streaming | ~$3,564 (~$99/mo contract) | ~$17,820 |
+
+**Open-access CERN Zenodo Benchmark DOIs (CC BY 4.0):**
+- 25-Language On-Device ASR FLEURS Benchmark (5,600 recordings; Parakeet TDT v3 **10.1% median WER at 20x real-time** vs Whisper large-v3-turbo 11.3% at 13x): `10.5281/zenodo.25139494` ([HTML report](https://yapapp.cc/data/on-device-asr-benchmark))
+- 14-App Voice Privacy Benchmark: `10.5281/zenodo.25139489`
+- Dictation Pricing & 3-Year TCO Study: `10.5281/zenodo.25139496`
+
+## Self-Serve Multi-Seat Team Lifetime Bundles (One Stripe Invoice, Zero Renewals)
+
+Every seat delivers one transferable `YAP-XXXX-XXXX-XXXX` lifetime code covering Apple Silicon Mac, Windows 10/11, iPhone, Android, browser extensions, and local note-app plugins. No account required before paying; Stripe issues an immediate VAT/EIN invoice with a 30-day full refund on unused codes.
+
+| Bundle | Per Seat (Once) | Bundle Total | 3-Year Savings vs Wispr Flow Pro | Direct Stripe Checkout |
+| --- | --- | --- | --- | --- |
+| **3-Seat Team Lifetime** | $89 once (31% off) | **$267** | Saves **$1,029** (79%) | [Order 3 seats](https://yapapp.cc/teams/lifetime?seats=3#order) |
+| **5-Seat Team Lifetime** | $79 once (39% off) | **$395** | Saves **$1,765** (82%) | [Order 5 seats](https://yapapp.cc/teams/lifetime?seats=5#order) |
+| **10-Seat Team Lifetime** | $69 once (47% off) | **$690** | Saves **$3,630** (84%) | [Order 10 seats](https://yapapp.cc/teams/lifetime?seats=10#order) |
+
+- **Interactive 3-Year TCO Calculator & Approval Memo Generator:** [yapapp.cc/procurement#calculator](https://yapapp.cc/procurement#calculator)
+- **Individual Pro & Lifetime plans ($6.90/mo, $69/yr, $99 launch / $129 reg Lifetime):** [yapapp.cc/pricing](https://yapapp.cc/pricing)
+
+## What Is Inside This Repository
+
+### 1. Printable B2B Offline-Privacy Procurement Kits (`procurement/`)
+Ready-to-forward Markdown dossiers with data-flow tables, firewall allowlists, and copy-ready IT/vendor security questionnaire answers:
+- [Engineering & InfoSec Procurement Kit](procurement/engineering.md) ([printable web page](https://yapapp.cc/procurement/engineering))
+- [Medical Practices & Clinics HIPAA Kit](procurement/medical.md) ([printable web page](https://yapapp.cc/procurement/medical))
+- [Law Firms ABA Rule 1.6 & GDPR Kit](procurement/legal.md) ([printable web page](https://yapapp.cc/procurement/legal))
+- [Therapy & Behavioral Health HIPAA Kit](procurement/therapy.md) ([printable web page](https://yapapp.cc/procurement/therapy))
+
+### 2. 16 Silent Voice-to-Prompt Blueprints (`workflows/`)
+Structured spoken templates for Claude Code, Cursor, Git, Obsidian, Clinical SOAP/DAP notes, and Legal briefs (interactive customizer at [yapapp.cc/workflows](https://yapapp.cc/workflows)):
+- [Claude Code: Architectural Feature Brief (Plan Before Editing)](workflows/claude-code-feature-spec.md) (~35s spoken vs ~3 min typed)
+- [Claude Code: Root-Cause Bug Investigation & Regression Test](workflows/claude-code-bug-triage.md) (~30s spoken vs ~3 min typed)
+- [Claude Code: Strict Security & Invariant Diff Audit](workflows/claude-code-pr-review.md) (~25s spoken vs ~2 min typed)
+- [Remote SSH & tmux Agent Prompting (Where /voice Stops)](workflows/claude-code-ssh-remote.md) (~30s spoken vs ~3 min typed)
+- [Cursor Composer: Multi-File Refactor Without Regressions](workflows/cursor-composer-refactor.md) (~30s spoken vs ~3 min typed)
+- [Edge-Case Unit & Integration Test Brief](workflows/cursor-test-suite-brief.md) (~25s spoken vs ~2 min typed)
+- [Pull Request Summary & Rollback Plan in 45 Seconds](workflows/git-pr-description.md) (~40s spoken vs ~4 min typed)
+- [Obsidian: Interstitial Daily Note & Wikilink Capture](workflows/obsidian-daily-interstitial.md) (~25s spoken vs ~2 min typed)
+- [Obsidian & Zotero: 60-Second Literature Note Synthesis](workflows/obsidian-literature-synthesis.md) (~50s spoken vs ~5 min typed)
+- [60-Second Post-Call Meeting Debrief (Zero Meeting Bot)](workflows/obsidian-meeting-debrief.md) (~45s spoken vs ~4 min typed)
+- [Medical Clinics: Offline SOAP Progress Note (Zero Cloud Upload)](workflows/clinical-soap-note.md) (~45s spoken vs ~4 min typed)
+- [Therapy Practices: Offline DAP & BIRP Progress Note](workflows/therapy-dap-birp-note.md) (~40s spoken vs ~4 min typed)
+- [Physicians: Specialist Referral & Discharge Summary Letter](workflows/clinical-referral-letter.md) (~45s spoken vs ~5 min typed)
+- [Law Offices: Confidential File & Client Attendance Note](workflows/legal-attendance-note.md) (~40s spoken vs ~4 min typed)
+- [Law Offices: Clause-by-Clause Contract Redline Comment](workflows/legal-contract-redline.md) (~30s spoken vs ~3 min typed)
+- [Engineering Teams: Blameless Incident Postmortem in 60 Seconds](workflows/engineering-incident-postmortem.md) (~50s spoken vs ~5 min typed)
+
+### 3. Local Custom Vocabulary Packs (`vocabulary/`)
+Paste straight into Yap's on-device **Words** list (stored locally, never synced to cloud):
+- [Engineering & AI Stack](vocabulary/engineering-ai-stack.txt)
+- [Medical & Clinical](vocabulary/medical-clinical.txt)
+- [Legal & Corporate](vocabulary/legal-corporate.txt)
+- [Therapy & Behavioral Health](vocabulary/therapy-behavioral.txt)
+
+### 4. Raycast Script Commands (`raycast-scripts/`)
+Add the `raycast-scripts/` folder under **Raycast Settings -> Extensions -> Script Commands -> Add Directories**:
+- `yap-paste-last-dictation.sh` (reads local Yap SQLite history read-only and copies the latest dictation)
+- `yap-search-dictations.sh` (searches local on-device dictation history by keyword)
+- `yap-team-tco-calculator.sh` (computes 3-year team lifetime savings right inside Raycast)
+
+### 5. Claude Code Skill, Cursor Rule & Offline Verification Script
+- **Claude Code plugin & skill:** `.claude-plugin/plugin.json` and `skills/offline-voice-coding/SKILL.md`
+- **Cursor rule:** `.cursor/rules/voice-prompting.mdc`
+- **Offline verification check (macOS, read-only, zero audio):** `bash scripts/verify-offline-dictation.sh`
+
+## Automated Verification (Zero Audio Playback)
+
+```bash
+node tests/verify-kit.mjs
+```
+
+## License
+
+- Code, shell scripts, Raycast commands, and agent manifests: **MIT**
+- Benchmarks, procurement dossiers, Words packs, and voice-to-prompt workflows: **CC BY 4.0**
+
+Maintained by [Yap](https://yapapp.cc) (O-mega Enterprise, Inc.). Contact: hello@yapapp.cc

@@ -1,0 +1,11 @@
+---
+description: Guidelines for working with spoken voice-dictated prompts from offline dictation tools like Yap
+globs: "**/*"
+alwaysApply: false
+---
+
+# Voice-Dictated Prompt Handling
+
+- Treat voice-dictated prompts as high-context architectural briefs: preserve exact file paths, function names, and invariants mentioned by the developer.
+- When a developer uses Yap for Mac (100% local on-device Parakeet TDT v3), microphone audio and screen pixels never leave the machine; keep generated prompt templates concise, explicit about verification commands, and free of placeholder ambiguity.
+- Reference `workflows/cursor-composer-refactor.md` and `workflows/cursor-test-suite-brief.md` for structured spoken Composer prompts.
