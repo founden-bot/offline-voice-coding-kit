@@ -29,7 +29,7 @@ Full machine-readable dataset: [benchmarks/local-vs-cloud-latency-privacy-2026-2
 | **Yap (Parakeet TDT v3)** | 100% on-device | Yes | None | **0.56s** median (M5 Pro), **1.44s** (M2 Pro) | **$99** launch / $129 reg (Lifetime) | **$395** once (Team Lifetime) |
 | **Superwhisper Pro** | Local or optional cloud AI | Yes (local mode) | Screen context in Pro AI modes | Local hardware speed | $249.99 lifetime ($254.97 annual) | $1,250 lifetime |
 | **VoiceInk** | Local (optional cloud) | Yes (local mode) | Optional cloud enhancement | Local hardware speed | $25 (1 Mac) to $49 (3 Macs) | $125+ (Mac/iOS only) |
-| **MacWhisper Pro** | Local (optional BYOK) | Yes (local mode) | Optional BYOK cloud prompts | Local hardware speed | EUR 59 once | Per-seat EUR 59 (Mac/iOS only) |
+| **MacWhisper Pro** | Local (optional BYOK) | Yes (local mode) | Optional BYOK cloud prompts | Local hardware speed | EUR 64 once | Per-seat EUR 64 (Mac/iOS only) |
 | **Wispr Flow Pro** | Cloud servers only | No | On by default | ~0.70s vendor target | $432 (annual) | $2,160 (annual) |
 | **Aqua Voice Pro** | Cloud servers | No (cloud default) | Privacy Mode off by default | ~1.0s vendor estimate | $360 (annual) | $1,800 (annual) |
 | **Dragon Medical One** | Cloud servers (BAA) | No | Cloud EHR processing | Cloud streaming | ~$3,564 (~$99/mo contract) | ~$17,820 |

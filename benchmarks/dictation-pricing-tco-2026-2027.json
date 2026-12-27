@@ -2,11 +2,11 @@
   "meta": {
     "title": "2026-2027 Dictation Software Pricing and Multi-Seat Team TCO Study",
     "publisher": "Yap Research (O-mega Enterprise Inc.)",
-    "updated": "2026-12-13",
+    "updated": "2026-12-27",
     "license": "CC-BY-4.0",
     "canonical_url": "https://yapapp.cc/data/dictation-app-prices",
     "links": [
-      "https://yapapp.cc/free-transcription-tools",
+      "https://yapapp.cc/audio-to-text",
       "https://yapapp.cc/online-dictation",
       "https://yapapp.cc/pricing#prepaid",
       "https://yapapp.cc/teams#order"
@@ -14,7 +14,17 @@
   },
   "records": [
     {
-      "product": "Yap Pay-Once (Individual)",
+      "product": "Yap Lifetime (individual)",
+      "billing": "Paid once: $129 ($99 until January 7, 2027)",
+      "price_1yr_1seat_usd": 129.0,
+      "price_3yr_1seat_usd": 129.0,
+      "team_10seats_1yr_usd": 690.0,
+      "team_25seats_1yr_usd": null,
+      "platforms": "Mac, Windows, iOS, Android",
+      "offline": "Yes"
+    },
+    {
+      "product": "Yap one-year licence (individual)",
       "billing": "1-year prepaid (no auto-renew)",
       "price_1yr_1seat_usd": 69.0,
       "price_3yr_1seat_usd": 207.0,
@@ -40,17 +50,17 @@
       "price_3yr_1seat_usd": 249.99,
       "team_10seats_1yr_usd": 849.9,
       "team_25seats_1yr_usd": 2124.75,
-      "platforms": "Mac, iOS, Windows beta",
+      "platforms": "Mac, Windows, iOS, Android",
       "offline": "Local + Cloud"
     },
     {
       "product": "Aqua Voice Pro",
-      "billing": "Annual subscription ($8/mo)",
-      "price_1yr_1seat_usd": 96.0,
-      "price_3yr_1seat_usd": 288.0,
-      "team_10seats_1yr_usd": 960.0,
-      "team_25seats_1yr_usd": 2400.0,
-      "platforms": "Mac, Windows, iOS",
+      "billing": "Annual subscription ($10/mo)",
+      "price_1yr_1seat_usd": 120.0,
+      "price_3yr_1seat_usd": 360.0,
+      "team_10seats_1yr_usd": 1200.0,
+      "team_25seats_1yr_usd": 3000.0,
+      "platforms": "Mac, Windows, iOS, Android",
       "offline": "No (Cloud)"
     },
     {
@@ -80,7 +90,7 @@
       "price_3yr_1seat_usd": 432.0,
       "team_10seats_1yr_usd": 1440.0,
       "team_25seats_1yr_usd": 3600.0,
-      "platforms": "Mac, iOS only",
+      "platforms": "Mac, Windows, iOS, Android",
       "offline": "No (Cloud)"
     },
     {
