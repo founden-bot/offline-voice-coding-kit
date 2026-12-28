@@ -1,5 +1,8 @@
 # Offline Voice Coding Kit (100% Local Mac Dictation)
 
+**Languages:** [English](README.md) · [Deutsch (DACH / DSGVO)](README.de.md) · [Português (Brasil & Portugal / LGPD)](README.pt-BR.md)
+
+
 Open-source voice-to-prompt workflows, Raycast Script Commands, Claude Code & Cursor skills, custom local Words vocabulary packs, verified local-vs-cloud latency & privacy benchmarks, and printable B2B IT/HIPAA/GDPR/ABA Rule 1.6 procurement kits built for **[Yap](https://yapapp.cc/voice-coding)** (100% on-device speech recognition for Apple Silicon Mac, Windows, iPhone, and Android).
 
 > **Why this repo exists:** Cloud dictation tools like Wispr Flow and Aqua Voice upload microphone audio to vendor servers (and capture screen/cursor context by default) while charging $120 to $180/seat/year forever. Engineering teams, medical clinics, law firms, and therapy practices need strictly local dictation they can verify offline and own outright.
