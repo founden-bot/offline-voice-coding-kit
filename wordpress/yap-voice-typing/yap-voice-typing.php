@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name:       Yap Voice Typing: Dictation for Block Editor
- * Plugin URI:        https://yapapp.cc/download?utm_source=wordpress-plugin&utm_medium=store&utm_campaign=wordpress-dictation
+ * Plugin URI:        https://yapapp.cc/download
  * Description:       Dictate directly into the WordPress Block Editor with browser speech recognition and export site vocabulary for 100% offline dictation with Yap.
  * Version:           1.0.0
  * Requires at least: 6.2
