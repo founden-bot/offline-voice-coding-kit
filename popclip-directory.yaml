@@ -1,0 +1,2 @@
+include: "popclip/*.popclipext"
+versionPrefix: popclip-v
