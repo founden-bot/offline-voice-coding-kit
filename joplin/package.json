@@ -1,5 +1,5 @@
 {
-  "name": "joplin-plugin-yap-dictation",
+  "name": "@yapapp-cc/joplin-plugin-yap-dictation",
   "version": "1.0.0",
   "description": "Private, 100% offline voice dictation history, 1-click note insertion, and Custom Words sync for Joplin with Yap (Mac & Windows). Zero cloud uploads.",
   "keywords": [
