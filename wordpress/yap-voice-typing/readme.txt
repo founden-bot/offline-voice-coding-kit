@@ -1,5 +1,5 @@
 === Yap Voice Typing: Dictation for Block Editor ===
-Contributors: yapapp
+Contributors: glp1prices
 Tags: voice typing, dictation, speech to text, block editor, accessibility
 Requires at least: 6.2
 Tested up to: 6.9
