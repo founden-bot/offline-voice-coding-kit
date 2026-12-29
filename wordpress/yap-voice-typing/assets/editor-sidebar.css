@@ -1,0 +1,41 @@
+.yapvt-controls {
+	margin-bottom: 12px;
+}
+
+.yapvt-record-btn,
+.yapvt-export-btn {
+	width: 100%;
+	justify-content: center;
+}
+
+.yapvt-interim {
+	padding: 8px 10px;
+	margin-bottom: 12px;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	background: #f6f7f7;
+	font-style: italic;
+	color: #1d2327;
+	word-break: break-word;
+}
+
+.yapvt-counter {
+	margin: 0 0 12px;
+	font-size: 12px;
+	color: #50575e;
+}
+
+.yapvt-note {
+	font-size: 12px;
+	line-height: 1.5;
+	color: #50575e;
+}
+
+.yapvt-notice {
+	margin: 0 0 12px;
+}
+
+.yapvt-links {
+	margin-top: 8px;
+	font-size: 12px;
+}
