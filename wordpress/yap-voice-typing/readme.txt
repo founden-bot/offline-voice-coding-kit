@@ -2,7 +2,7 @@
 Contributors: glp1prices
 Tags: voice typing, dictation, speech to text, block editor, accessibility
 Requires at least: 6.2
-Tested up to: 6.9
+Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 1.0.0
 License: GPLv2 or later
@@ -26,7 +26,7 @@ Dictate posts directly into the WordPress Block Editor with voice typing and exp
 ### Privacy & How Speech Recognition Works
 
 * Inside the WordPress Block Editor, this plugin uses your browser's built-in Web Speech API (`SpeechRecognition` / `webkitSpeechRecognition`). Nothing is sent to your WordPress server or to Yap's servers. Depending on your browser and operating system, browser-provided speech recognition may process audio on-device (for example on modern Apple Silicon macOS with Safari) or through your browser vendor's speech service (for example Google in Chrome or Microsoft in Edge).
-* If you need **100% offline, on-device dictation** where audio never leaves your computer in any app (WordPress, email, docs, notes, or code editors), you can optionally pair this plugin with [Yap for Mac and Windows](https://yapapp.cc/download?utm_source=wordpress-plugin&utm_medium=store&utm_campaign=wordpress-dictation).
+* If you need **100% offline, on-device dictation** where audio never leaves your computer in any app (WordPress, email, docs, notes, or code editors), you can optionally pair this plugin with [Yap for Mac and Windows](https://yapapp.cc/download) by O-mega Enterprise, Inc.
 
 == Installation ==
 
@@ -48,10 +48,6 @@ Chrome, Edge, and Safari support the browser Web Speech API. If you use Firefox 
 = Does it slow down my public website? =
 
 No. Assets are enqueued exclusively via `enqueue_block_editor_assets` and never load on public front-end pages.
-
-== Screenshots ==
-
-1. Yap Voice Typing sidebar inside the WordPress Block Editor showing live dictation controls, language selector, and site vocabulary export.
 
 == Changelog ==
 
