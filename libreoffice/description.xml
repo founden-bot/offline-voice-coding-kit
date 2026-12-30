@@ -3,14 +3,14 @@
              xmlns:d="http://openoffice.org/extensions/description/2006"
              xmlns:xlink="http://www.w3.org/1999/xlink">
   <identifier value="cc.yapapp.libreoffice"/>
-  <version value="1.0.0"/>
+  <version value="1.0.1"/>
   <platform value="all"/>
   <dependencies>
     <d:LibreOffice-minimal-version value="7.0" d:name="LibreOffice 7.0"/>
   </dependencies>
   <publisher>
-    <name xlink:href="https://yapapp.cc/teams" lang="en">Yap (O-mega Enterprise, Inc.)</name>
-    <name xlink:href="https://yapapp.cc/de/teams" lang="de">Yap (O-mega Enterprise, Inc.)</name>
+    <name xlink:href="https://yapapp.cc/libreoffice" lang="en">Yap (O-mega Enterprise, Inc.)</name>
+    <name xlink:href="https://yapapp.cc/de/libreoffice" lang="de">Yap (O-mega Enterprise, Inc.)</name>
   </publisher>
   <display-name>
     <name lang="en">Yap Offline Dictation</name>

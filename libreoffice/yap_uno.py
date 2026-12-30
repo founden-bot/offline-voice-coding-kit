@@ -60,11 +60,15 @@ class YapJobExecutor(unohelper.Base, XJobExecutor):
         if data_dir is None:
             self._message_box("Yap Offline Dictation", "Could not locate Yap's local data directory.")
             return
-        latest = yap_core.read_latest_dictation(data_dir)
+        try:
+            latest = yap_core.read_latest_dictation(data_dir)
+        except Exception as exc:
+            self._message_box("Yap Offline Dictation", "Could not read local Yap history: {}".format(exc))
+            return
         if not latest:
             self._message_box(
                 "Yap Offline Dictation",
-                "No local Yap dictation history was found. Install Yap from https://yapapp.cc/teams and dictate first.",
+                "No local Yap dictation history was found. Install Yap for Mac or Windows from https://yapapp.cc/libreoffice and dictate first.",
             )
             return
         controller = doc.getCurrentController()
@@ -91,7 +95,11 @@ class YapJobExecutor(unohelper.Base, XJobExecutor):
         if data_dir is None:
             self._message_box("Yap Offline Dictation", "Could not locate Yap's local data directory.")
             return
-        added, skipped, total = yap_core.add_custom_words(data_dir, terms)
+        try:
+            added, skipped, total = yap_core.add_custom_words(data_dir, terms)
+        except Exception as exc:
+            self._message_box("Yap Offline Dictation", "Could not update custom-words.json: {}".format(exc))
+            return
         if added:
             self._message_box(
                 "Yap Offline Dictation",
@@ -108,7 +116,7 @@ class YapJobExecutor(unohelper.Base, XJobExecutor):
     def _open_transcriber(self):
         loc = ""
         try:
-            loc = locale.getdefaultlocale()[0] or ""
+            loc = (locale.getlocale()[0] or "")
         except Exception:
             pass
         webbrowser.open(yap_core.transcriber_url(loc))

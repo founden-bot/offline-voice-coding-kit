@@ -1,7 +1,9 @@
 """Pure-Python local storage helpers for Yap Offline Dictation in LibreOffice Writer.
 
 Reads Yap's local SQLite dictation history read-only and updates local custom-words.json
-with atomic 0600 writes on POSIX. Makes zero network requests.
+with atomic 0600 writes on POSIX, preserving unknown fields and all declined entries.
+Aborts without writing if an existing custom-words.json cannot be read or validated.
+Makes zero network requests.
 """
 
 from __future__ import annotations
@@ -11,11 +13,12 @@ import os
 import re
 import sqlite3
 import sys
+import tempfile
 from pathlib import Path
 from typing import Iterable, List, Optional, Tuple
+from urllib.parse import quote
 
 MAX_WORD_LENGTH = 80
-MAX_DECLINED = 2000
 DELIVERED_STATUSES = ("inserted", "sent", "copied")
 
 
@@ -54,7 +57,13 @@ def candidate_data_dirs(
 
 def _dir_mtime(directory: Path) -> float:
     best = 0.0
-    for rel in ("custom-words.json", os.path.join("dictation-history", "history.sqlite"), "."):
+    for rel in (
+        "custom-words.json",
+        os.path.join("dictation-history", "history.sqlite"),
+        os.path.join("dictation-history", "history.sqlite-wal"),
+        os.path.join("dictation-history", "history.sqlite-shm"),
+        ".",
+    ):
         target = directory / rel
         try:
             best = max(best, target.stat().st_mtime)
@@ -84,7 +93,7 @@ def read_latest_dictation(data_dir: Path) -> Optional[str]:
     db_path = data_dir / "dictation-history" / "history.sqlite"
     if not db_path.is_file():
         return None
-    uri = f"file:{db_path.as_posix()}?mode=ro"
+    uri = f"file:{quote(db_path.resolve().as_posix(), safe='/:')}?mode=ro"
     conn = sqlite3.connect(uri, uri=True, timeout=2.0)
     try:
         row = conn.execute(
@@ -114,23 +123,35 @@ def split_terms(raw_text: str) -> List[str]:
 
 def add_custom_words(data_dir: Path, terms: Iterable[str]) -> Tuple[List[str], List[str], int]:
     words_file = data_dir / "custom-words.json"
+    extra: dict = {}
     words: List[dict] = []
-    declined: List[dict] = []
+    declined: List[object] = []
+
     if words_file.is_file():
+        raw_text = words_file.read_text(encoding="utf-8")
+        if not raw_text.strip():
+            raise ValueError("Existing custom-words.json is empty; aborting to prevent vocabulary loss.")
         try:
-            raw = json.loads(words_file.read_text(encoding="utf-8"))
-            if isinstance(raw, dict):
-                for item in raw.get("words", []):
-                    if isinstance(item, dict) and isinstance(item.get("word"), str) and isinstance(item.get("heard"), list):
-                        heard = [h for h in item["heard"] if isinstance(h, str)]
-                        words.append({"word": item["word"], "heard": heard})
-                for dec in raw.get("declined", []):
-                    if isinstance(dec, dict) and isinstance(dec.get("word"), str) and isinstance(dec.get("heard"), str):
-                        declined.append({"word": dec["word"], "heard": dec["heard"]})
-                if len(declined) > MAX_DECLINED:
-                    declined = declined[-MAX_DECLINED:]
-        except (OSError, ValueError):
-            pass
+            raw = json.loads(raw_text)
+        except ValueError as exc:
+            raise ValueError(f"Existing custom-words.json contains invalid JSON ({exc}); aborting.") from exc
+        if not isinstance(raw, dict):
+            raise ValueError("Existing custom-words.json must contain a JSON object; aborting.")
+        if "words" in raw and not isinstance(raw["words"], list):
+            raise ValueError("Existing custom-words.json has a non-list 'words' field; aborting.")
+        if "declined" in raw and not isinstance(raw["declined"], list):
+            raise ValueError("Existing custom-words.json has a non-list 'declined' field; aborting.")
+
+        extra = {k: v for k, v in raw.items() if k not in ("words", "declined")}
+        for idx, item in enumerate(raw.get("words") or []):
+            if not isinstance(item, dict) or not isinstance(item.get("word"), str):
+                raise ValueError(f"Existing custom-words.json has an invalid word entry at index {idx}; aborting.")
+            copied = dict(item)
+            heard = item.get("heard")
+            copied["heard"] = list(heard) if isinstance(heard, list) else []
+            words.append(copied)
+        for dec in raw.get("declined") or []:
+            declined.append(dict(dec) if isinstance(dec, dict) else dec)
 
     existing = {item["word"].lower() for item in words}
     added: List[str] = []
@@ -149,15 +170,22 @@ def add_custom_words(data_dir: Path, terms: Iterable[str]) -> Tuple[List[str], L
 
     if added:
         data_dir.mkdir(parents=True, exist_ok=True)
-        tmp_file = words_file.with_suffix(".json.tmp")
-        payload = json.dumps({"words": words, "declined": declined}, ensure_ascii=False) + "\n"
-        tmp_file.write_text(payload, encoding="utf-8")
-        if os.name == "posix":
+        payload = json.dumps({**extra, "words": words, "declined": declined}, ensure_ascii=False) + "\n"
+        fd, tmp_name = tempfile.mkstemp(prefix=".custom-words.", suffix=".tmp", dir=str(data_dir))
+        try:
+            if os.name == "posix":
+                os.fchmod(fd, 0o600)
+            with os.fdopen(fd, "w", encoding="utf-8", newline="\n") as handle:
+                handle.write(payload)
+                handle.flush()
+                os.fsync(handle.fileno())
+            os.replace(tmp_name, words_file)
+        except Exception:
             try:
-                os.chmod(tmp_file, 0o600)
+                os.unlink(tmp_name)
             except OSError:
                 pass
-        os.replace(tmp_file, words_file)
+            raise
 
     return added, skipped, len(words)
 

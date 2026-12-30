@@ -1,4 +1,4 @@
-"""Builds libreoffice/dist/yap-libreoffice-1.0.0.oxt cleanly."""
+"""Builds libreoffice/dist/yap-libreoffice-1.0.1.oxt cleanly."""
 
 import shutil
 import zipfile
@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 DIST = ROOT / "dist"
-OUT = DIST / "yap-libreoffice-1.0.0.oxt"
+OUT = DIST / "yap-libreoffice-1.0.1.oxt"
 
 FILES = [
     "META-INF/manifest.xml",

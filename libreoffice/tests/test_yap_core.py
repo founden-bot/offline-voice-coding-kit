@@ -19,15 +19,18 @@ class YapCoreTests(unittest.TestCase):
             ["DSGVO", "Auftragsverarbeitung", "§ 203 StGB"],
         )
 
-    def test_add_custom_words_preserves_existing_and_declined(self):
+    def test_add_custom_words_preserves_unknown_fields_and_large_declined(self):
         with tempfile.TemporaryDirectory() as tmp:
             data_dir = Path(tmp)
             words_file = data_dir / "custom-words.json"
+            declined = [{"word": f"w{i}", "heard": f"h{i}", "extra": i} for i in range(2500)]
             words_file.write_text(
                 json.dumps(
                     {
-                        "words": [{"word": "Kowalczyk", "heard": ["Kovalchik"]}],
-                        "declined": [{"word": "foo", "heard": "bar"}],
+                        "schemaVersion": 2,
+                        "customMeta": {"source": "desktop"},
+                        "words": [{"word": "Kowalczyk", "heard": ["Kovalchik"], "note": "keep"}],
+                        "declined": declined,
                     }
                 ),
                 encoding="utf-8",
@@ -39,15 +42,32 @@ class YapCoreTests(unittest.TestCase):
             self.assertEqual(skipped, ["kowalczyk"])
             self.assertEqual(total, 3)
             saved = json.loads(words_file.read_text(encoding="utf-8"))
+            self.assertEqual(saved["schemaVersion"], 2)
+            self.assertEqual(saved["customMeta"]["source"], "desktop")
             self.assertEqual(len(saved["words"]), 3)
             self.assertEqual(saved["words"][0]["heard"], ["Kovalchik"])
-            self.assertEqual(saved["declined"], [{"word": "foo", "heard": "bar"}])
+            self.assertEqual(saved["words"][0]["note"], "keep")
+            self.assertEqual(len(saved["declined"]), 2500)
+            self.assertEqual(saved["declined"][2499]["extra"], 2499)
             if os.name == "posix":
                 self.assertEqual(oct(words_file.stat().st_mode & 0o777), "0o600")
 
-    def test_read_latest_dictation_reads_only_delivered(self):
+    def test_add_custom_words_aborts_on_malformed_or_empty_existing_file(self):
         with tempfile.TemporaryDirectory() as tmp:
             data_dir = Path(tmp)
+            words_file = data_dir / "custom-words.json"
+            words_file.write_text("{not valid json", encoding="utf-8")
+            with self.assertRaises(ValueError):
+                yap_core.add_custom_words(data_dir, ["Nextcloud"])
+            self.assertEqual(words_file.read_text(encoding="utf-8"), "{not valid json")
+
+            words_file.write_text("   ", encoding="utf-8")
+            with self.assertRaises(ValueError):
+                yap_core.add_custom_words(data_dir, ["Nextcloud"])
+
+    def test_read_latest_dictation_handles_spaces_and_filters_status(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            data_dir = Path(tmp) / "Application Support" / "Yap"
             hist_dir = data_dir / "dictation-history"
             hist_dir.mkdir(parents=True)
             db_path = hist_dir / "history.sqlite"
