@@ -177,3 +177,8 @@ Import any curated domain vocabulary pack (`engineering-ai-stack`, `writers-acce
 
 - Official MCP Registry server: `cc.yapapp/yap` (`v1.2.0`, `npx -y @yapapp-cc/yap-mcp` or `uvx yap-mcp`) for Claude Code, Cursor, VS Code, Windsurf, and Claude Desktop (`founden-bot/yap-mcp`).
 - Zero-login Stripe Checkout for [Yap Pro Lifetime ($99 once, launch through Jan 7)](https://yapapp.cc/pricing?utm_source=github&utm_medium=readme&utm_campaign=yap-kit-1.2#prepaid) or [Team Lifetime Packs (3/5/10 seats with VAT/EIN invoice)](https://yapapp.cc/teams/lifetime?utm_source=github&utm_medium=readme&utm_campaign=yap-kit-1.2#order).
+
+## 2027 Desk Setup & Zero-Cloud Verification
+
+- **Return-to-Work Mac & Windows Setup Hub:** [yapapp.cc/back-to-work](https://yapapp.cc/back-to-work) (role workflows for writers, clinicians, legal/consulting pros, and developers, custom hotkey configuration, and direct Stripe / Setapp / Mac App Store / Homebrew access).
+- **Offline Audio Transcription & Airplane Mode Proof:** [yapapp.cc/offline-transcription](https://yapapp.cc/offline-transcription) (first 60 minutes per file free locally in your browser with zero cloud upload, verifiable in Airplane Mode, plus solo and multi-seat Team Lifetime licences).
