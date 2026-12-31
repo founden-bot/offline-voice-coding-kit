@@ -185,3 +185,12 @@ Import any curated domain vocabulary pack (`engineering-ai-stack`, `writers-acce
 
 - **Return-to-Work Mac & Windows Setup Hub:** [yapapp.cc/back-to-work](https://yapapp.cc/back-to-work) (role workflows for writers, clinicians, legal/consulting pros, and developers, custom hotkey configuration, and direct Stripe / Setapp / Mac App Store / Homebrew access).
 - **Offline Audio Transcription & Airplane Mode Proof:** [yapapp.cc/offline-transcription](https://yapapp.cc/offline-transcription) (first 60 minutes per file free locally in your browser with zero cloud upload, verifiable in Airplane Mode, plus solo and multi-seat Team Lifetime licences).
+
+## Q1 2027 Offline Dictation Switcher CLI & 12-App Cost Dataset
+
+Migrate custom vocabularies strictly offline (`switcher/bin/dictation-switcher.mjs`, 5/5 unit tests) from Dragon TXT, MacWhisper, VoiceInk, Aqua Voice, Superwhisper, Wispr Flow, Typeless, Monologue, Willow Voice, Otter.ai, and Granola into portable local JSON/CSV/TXT, or run the interactive browser converter at [yapapp.cc/switch](https://yapapp.cc/switch).
+
+- Verified 12-app 2027 privacy & 3-year cost dataset (CC BY 4.0): [`switcher/data/2027-dictation-comparison.json`](./switcher/data/2027-dictation-comparison.json)
+- App-by-app 2027 switcher guides: [Wispr Flow](https://yapapp.cc/wispr-flow-alternative) | [Typeless](https://yapapp.cc/typeless-alternative) | [Monologue](https://yapapp.cc/monologue-alternative) | [Willow Voice](https://yapapp.cc/willow-voice-alternative) | [Otter.ai](https://yapapp.cc/otter-alternative) | [Granola](https://yapapp.cc/granola-alternative) | [Superwhisper](https://yapapp.cc/superwhisper-alternative) | [Aqua Voice](https://yapapp.cc/aqua-voice-alternative) | [Dragon](https://yapapp.cc/dragon-alternative)
+- European GDPR / DSGVO / AVG / RGPD Wispr Flow switcher guides: [Deutsch](https://yapapp.cc/de/wispr-flow-alternative) | [Nederlands](https://yapapp.cc/nl/wispr-flow-alternative) | [Français](https://yapapp.cc/fr/wispr-flow-alternative) | [Español](https://yapapp.cc/es/wispr-flow-alternative) | [Italiano](https://yapapp.cc/it/wispr-flow-alternative) | [Português](https://yapapp.cc/pt/wispr-flow-alternative)
+- Direct Q1 2027 offer ($49/€49 first year or $99/€99 Lifetime Pro through Jan 7): [yapapp.cc/pricing#deal](https://yapapp.cc/pricing#deal)
