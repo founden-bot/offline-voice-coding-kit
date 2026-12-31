@@ -1,0 +1,33 @@
+{
+  "name": "dictation-switcher",
+  "version": "1.0.0",
+  "description": "Zero-dependency offline CLI to convert custom dictation dictionaries (Wispr Flow, Typeless, Monologue, Willow Voice, Superwhisper, Aqua Voice, MacWhisper, VoiceInk, Dragon, Otter, Granola) into portable local JSON/CSV/TXT and compare 3-year dictation costs.",
+  "type": "module",
+  "bin": {
+    "dictation-switcher": "./bin/dictation-switcher.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/switcher.test.mjs"
+  },
+  "keywords": [
+    "dictation",
+    "speech-to-text",
+    "offline-dictation",
+    "wispr-flow-alternative",
+    "typeless-alternative",
+    "monologue-alternative",
+    "dragon-alternative",
+    "custom-vocabulary",
+    "privacy",
+    "parakeet"
+  ],
+  "license": "MIT",
+  "homepage": "https://yapapp.cc/switch",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/founden-bot/dictation-switcher.git"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
