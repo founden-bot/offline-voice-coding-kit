@@ -15,6 +15,9 @@ brew trust --cask founden-bot/tap/yap
 brew install --cask founden-bot/tap/yap
 ```
 
+- **Interactive hotkey & conflict checker (Mac & Windows):** [yapapp.cc/setup](https://yapapp.cc/setup?utm_source=github&utm_medium=readme&utm_campaign=offline-voice-coding-kit&utm_content=setup)
+- **Compare Yap vs whisper.cpp, mlx-whisper, Handy, and Talon:** [yapapp.cc/mac-cli-dictation](https://yapapp.cc/mac-cli-dictation?utm_source=github&utm_medium=readme&utm_campaign=offline-voice-coding-kit&utm_content=cli-compare)
+- **Verified releases, SHA-256 checksums, and Atom/JSON feeds:** [yapapp.cc/releases](https://yapapp.cc/releases?utm_source=github&utm_medium=readme&utm_campaign=offline-voice-coding-kit&utm_content=releases) (`/releases.xml`, `/releases.json`)
 - **Direct notarized Mac download:** [yapapp.cc/mac](https://yapapp.cc/mac?utm_source=github&utm_medium=readme&utm_campaign=offline-voice-coding-kit&utm_content=mac) (types into Claude Code, Cursor, Codex, Ghostty, iTerm2, Warp, Obsidian, and SSH sessions without modifying the clipboard or pressing Enter)
 - **Try offline transcription in your browser first (zero install):** [yapapp.cc/audio-to-text](https://yapapp.cc/audio-to-text?utm_source=github&utm_medium=readme&utm_campaign=offline-voice-coding-kit&utm_content=demo)
 - **Interactive 3-Year Savings Calculator & Role Playbooks:** [Developer Calculator](https://yapapp.cc/calculator?profile=developers&utm_source=github&utm_medium=readme&utm_campaign=offline-voice-coding-kit&utm_content=calculator) · [Claude Code & Cursor Local Playbook](https://yapapp.cc/playbooks/claude-code-cursor-local-voice-coding?utm_source=github&utm_medium=readme&utm_campaign=offline-voice-coding-kit&utm_content=playbook) · [All Role Playbooks (Clinicians, Developers, Legal)](https://yapapp.cc/playbooks?utm_source=github&utm_medium=readme&utm_campaign=offline-voice-coding-kit&utm_content=playbooks)
