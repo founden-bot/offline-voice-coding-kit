@@ -1,0 +1,141 @@
+{
+  "checked": "2026-12-31",
+  "license": "CC-BY-4.0",
+  "source": "https://yapapp.cc/switch",
+  "currency": "USD",
+  "apps": [
+    {
+      "id": "yap",
+      "name": "Yap",
+      "processing": "100% on-device (NVIDIA Parakeet TDT 0.6B v3)",
+      "offline": "Yes (up to 1 year between checks on Mac/Windows)",
+      "platforms": ["Mac (Apple Silicon, macOS 13+)", "Windows (x64 & ARM64)", "iPhone", "Android"],
+      "annualUsd": 69,
+      "promoFirstYearUsd": 49,
+      "lifetimeUsd": 129,
+      "promoLifetimeUsd": 99,
+      "promoEnds": "2027-01-07",
+      "oneTimeOption": true,
+      "url": "https://yapapp.cc/pricing#deal"
+    },
+    {
+      "id": "wispr-flow",
+      "name": "Wispr Flow",
+      "processing": "Cloud servers only (reads screen context by default)",
+      "offline": "No",
+      "platforms": ["Mac", "Windows (x64)", "Linux", "iPhone", "Android"],
+      "annualUsd": 144,
+      "monthlyUsd": 15,
+      "oneTimeOption": false,
+      "url": "https://yapapp.cc/wispr-flow-alternative"
+    },
+    {
+      "id": "typeless",
+      "name": "Typeless",
+      "processing": "Cloud transcription + third-party LLMs (Microsoft, Google)",
+      "offline": "No",
+      "platforms": ["Mac", "Windows", "Linux", "iPhone", "Android"],
+      "annualUsd": 144,
+      "monthlyUsd": 30,
+      "oneTimeOption": false,
+      "url": "https://yapapp.cc/typeless-alternative"
+    },
+    {
+      "id": "monologue",
+      "name": "Monologue",
+      "processing": "Cloud AI by default; local Apple Silicon Mac primary language",
+      "offline": "Mac primary language only",
+      "platforms": ["Mac (macOS 14+)", "iPhone", "iPad", "Apple Watch"],
+      "annualUsd": 144,
+      "monthlyUsd": 15,
+      "oneTimeOption": false,
+      "url": "https://yapapp.cc/monologue-alternative"
+    },
+    {
+      "id": "willow-voice",
+      "name": "Willow Voice",
+      "processing": "US cloud servers + AI subprocessors (offline mode option)",
+      "offline": "In offline mode",
+      "platforms": ["Mac", "Windows", "iPhone", "Android"],
+      "annualUsd": 144,
+      "monthlyUsd": 15,
+      "oneTimeOption": false,
+      "url": "https://yapapp.cc/willow-voice-alternative"
+    },
+    {
+      "id": "superwhisper",
+      "name": "Superwhisper",
+      "processing": "Local models or optional cloud AI modes",
+      "offline": "Yes (local models)",
+      "platforms": ["Mac", "Windows", "iPhone"],
+      "annualUsd": 85,
+      "monthlyUsd": 8.49,
+      "lifetimeUsd": 249.99,
+      "oneTimeOption": true,
+      "url": "https://yapapp.cc/superwhisper-alternative"
+    },
+    {
+      "id": "aqua-voice",
+      "name": "Aqua Voice",
+      "processing": "Cloud servers (reads screen context)",
+      "offline": "No (cloud mode)",
+      "platforms": ["Mac", "Windows"],
+      "annualUsd": 96,
+      "monthlyUsd": 10,
+      "oneTimeOption": false,
+      "url": "https://yapapp.cc/aqua-voice-alternative"
+    },
+    {
+      "id": "otter",
+      "name": "Otter.ai",
+      "processing": "Cloud servers (trains on de-identified audio/transcripts)",
+      "offline": "No",
+      "platforms": ["Web", "Mac", "Windows", "iPhone", "Android"],
+      "annualUsd": 100,
+      "monthlyUsd": 16.99,
+      "oneTimeOption": false,
+      "url": "https://yapapp.cc/otter-alternative"
+    },
+    {
+      "id": "granola",
+      "name": "Granola",
+      "processing": "Cloud transcription (Deepgram, Assembly) + cloud LLMs",
+      "offline": "No",
+      "platforms": ["Desktop", "iPhone", "Android", "Apple Watch"],
+      "annualUsd": 168,
+      "monthlyUsd": 14,
+      "oneTimeOption": false,
+      "url": "https://yapapp.cc/granola-alternative"
+    },
+    {
+      "id": "dragon-16",
+      "name": "Dragon Professional 16",
+      "processing": "Local on Windows",
+      "offline": "Yes (Windows only)",
+      "platforms": ["Windows"],
+      "lifetimeUsd": 699,
+      "oneTimeOption": true,
+      "url": "https://yapapp.cc/dragon-alternative"
+    },
+    {
+      "id": "macwhisper",
+      "name": "MacWhisper Pro",
+      "processing": "Local on Mac (optional cloud LLMs)",
+      "offline": "Yes (Mac only)",
+      "platforms": ["Mac"],
+      "lifetimeUsd": 69,
+      "oneTimeOption": true,
+      "url": "https://yapapp.cc/macwhisper-alternative"
+    },
+    {
+      "id": "voiceink",
+      "name": "VoiceInk",
+      "processing": "Local on Mac (optional cloud LLMs)",
+      "offline": "Yes (macOS 15+)",
+      "platforms": ["Mac (macOS 15+)", "iPhone"],
+      "lifetimeUsd": 25,
+      "oneTimeOption": true,
+      "url": "https://yapapp.cc/voiceink-alternative"
+    }
+  ]
+}
