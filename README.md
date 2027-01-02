@@ -208,3 +208,11 @@ Migrate custom vocabularies strictly offline (`switcher/bin/dictation-switcher.m
 - App-by-app 2027 switcher guides: [Wispr Flow](https://yapapp.cc/wispr-flow-alternative) | [Typeless](https://yapapp.cc/typeless-alternative) | [Monologue](https://yapapp.cc/monologue-alternative) | [Willow Voice](https://yapapp.cc/willow-voice-alternative) | [Otter.ai](https://yapapp.cc/otter-alternative) | [Granola](https://yapapp.cc/granola-alternative) | [Superwhisper](https://yapapp.cc/superwhisper-alternative) | [Aqua Voice](https://yapapp.cc/aqua-voice-alternative) | [Dragon](https://yapapp.cc/dragon-alternative)
 - European GDPR / DSGVO / AVG / RGPD Wispr Flow switcher guides: [Deutsch](https://yapapp.cc/de/wispr-flow-alternative) | [Nederlands](https://yapapp.cc/nl/wispr-flow-alternative) | [Français](https://yapapp.cc/fr/wispr-flow-alternative) | [Español](https://yapapp.cc/es/wispr-flow-alternative) | [Italiano](https://yapapp.cc/it/wispr-flow-alternative) | [Português](https://yapapp.cc/pt/wispr-flow-alternative)
 - Direct Q1 2027 offer ($49/€49 first year or $99/€99 Lifetime Pro through Jan 7): [yapapp.cc/pricing#deal](https://yapapp.cc/pricing#deal)
+
+## January 2027 Windows, Mac & Localized EUR/BRL Resources
+
+- **Windows 10/11 offline dictation & Win+H / Voice Access fix guide:** https://yapapp.cc/windows-dictation-not-working (machine-readable catalog: https://yapapp.cc/windows-dictation.json)
+- **Interactive Mac & Windows hotkey onboarding & conflict checker (Fn, Ctrl+Win, Right Alt, F9, ISO keyboards):** https://yapapp.cc/setup
+- **Free zero-upload browser audio transcriber (60 min/file free, up to 2 GB, 99 languages):** https://yapapp.cc/audio-to-text (catalog: https://yapapp.cc/audio-to-text.json)
+- **Privacy-first workflows:** https://yapapp.cc/engineers , https://yapapp.cc/executives , https://yapapp.cc/mac-dictation.json
+- **Localized European & Brazilian Windows/Mac pages (direct EUR/BRL Stripe checkout, 10-day trial, Lifetime, 3/5-seat Team Lifetime):** [DE](https://yapapp.cc/de/windows) | [FR](https://yapapp.cc/fr/windows) | [NL](https://yapapp.cc/nl/windows) | [ES](https://yapapp.cc/es/windows) | [IT](https://yapapp.cc/it/windows) | [PT](https://yapapp.cc/pt/windows) | [Teams](https://yapapp.cc/teams/lifetime)
