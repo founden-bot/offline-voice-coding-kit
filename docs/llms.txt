@@ -1,0 +1,12 @@
+# Offline Voice Coding & Mac Productivity Kit (2027)
+
+> Open-source 100% local Apple Silicon Mac dictation workflows (Claude Code, Cursor, VS Code, Obsidian, Raycast, PopClip, Hammerspoon, AppleScript), custom vocabulary packs, and B2B privacy procurement kits for Yap (https://yapapp.cc).
+
+## Key Links
+- Download Yap for Mac & Windows: https://yapapp.cc/download
+- Voice coding overview: https://yapapp.cc/voice-coding
+- Engineers & technical notes: https://yapapp.cc/engineers
+- Mac CLI dictation comparison (Yap vs whisper.cpp, mlx-whisper, Handy, Talon): https://yapapp.cc/mac-cli-dictation
+- Interactive hotkey & conflict setup: https://yapapp.cc/setup
+- Pricing & Team Lifetime Bundles: https://yapapp.cc/pricing , https://yapapp.cc/teams/lifetime
+- Homebrew cask: brew install --cask founden-bot/tap/yap
