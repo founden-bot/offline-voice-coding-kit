@@ -216,3 +216,10 @@ Migrate custom vocabularies strictly offline (`switcher/bin/dictation-switcher.m
 - **Free zero-upload browser audio transcriber (60 min/file free, up to 2 GB, 99 languages):** https://yapapp.cc/audio-to-text (catalog: https://yapapp.cc/audio-to-text.json)
 - **Privacy-first workflows:** https://yapapp.cc/engineers , https://yapapp.cc/executives , https://yapapp.cc/mac-dictation.json
 - **Localized European & Brazilian Windows/Mac pages (direct EUR/BRL Stripe checkout, 10-day trial, Lifetime, 3/5-seat Team Lifetime):** [DE](https://yapapp.cc/de/windows) | [FR](https://yapapp.cc/fr/windows) | [NL](https://yapapp.cc/nl/windows) | [ES](https://yapapp.cc/es/windows) | [IT](https://yapapp.cc/it/windows) | [PT](https://yapapp.cc/pt/windows) | [Teams](https://yapapp.cc/teams/lifetime)
+
+## 2027 Offline Dictation Privacy & Latency Guides
+
+- **Read the Docs (DR 93):** [https://offline-dictation-privacy-guide.readthedocs.io/en/latest/](https://offline-dictation-privacy-guide.readthedocs.io/en/latest/)
+- **GitHub Pages (DR 96):** [https://founden-bot.github.io/offline-dictation-privacy-guide/](https://founden-bot.github.io/offline-dictation-privacy-guide/)
+- **Kaggle 2027 Dataset (DR 93):** [https://www.kaggle.com/datasets/yapappcc/offline-dictation-privacy-latency-2027](https://www.kaggle.com/datasets/yapappcc/offline-dictation-privacy-latency-2027)
+- **Direct Download & Confidential Dictation:** [https://yapapp.cc/confidential-dictation](https://yapapp.cc/confidential-dictation) | [https://yapapp.cc/download](https://yapapp.cc/download) | [https://yapapp.cc/pricing](https://yapapp.cc/pricing)
