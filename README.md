@@ -7,6 +7,8 @@ Open-source voice-to-prompt workflows, Raycast Script Commands, Claude Code & Cu
 
 > **Why this repo exists:** Cloud dictation tools like Wispr Flow and Aqua Voice upload microphone audio to vendor servers (and capture screen/cursor context by default) while charging $120 to $180/seat/year forever. Engineering teams, medical clinics, law firms, and therapy practices need strictly local dictation they can verify offline and own outright.
 
+> **Live 2027 Hubs:** [GitHub Pages Kit Hub](https://founden-bot.github.io/offline-voice-coding-kit/) · [2027 Mac Dictation Switcher & TCO Guide](https://founden-bot.github.io/dictation-switcher/) · [25-Language Mac ASR Benchmark](https://founden-bot.github.io/on-device-asr-benchmark/) · [Internet Archive Vertical Playbook](https://archive.org/details/yapapp-privacy-accessibility-writer-dictation-2027)
+
 ## Quick Install on Mac (Homebrew or Direct)
 
 ```bash
